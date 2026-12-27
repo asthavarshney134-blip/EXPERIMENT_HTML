@@ -1,0 +1,28 @@
+.outer a{
+    border: 1px solid white;
+    background-color: lightblue;
+    padding: 20px;
+    display: inline-block;
+    text-decoration: none;
+    color: purple;
+    margin: 8px;
+}
+h1{
+    text-align: center;
+    color: black;
+    background-color: gray;
+    padding: 10px;
+}
+.inner a {
+    border: 1px solid white;
+    padding:20px;
+    background-color: lightgreen;
+    text-decoration: none;
+    display: inline-block;
+    color: purple;
+    margin: 8px;
+}
+.box{
+    border: 2px solid black;
+    padding: 10px;
+}
